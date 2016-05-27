@@ -4,7 +4,7 @@ Xem thêm: **[Dịch vụ thiết kế web](http://thietkewebshop.vn/thiet-ke-we
 
 ![tương phản trong thiết kế web](http://thietkewebshop.vn/media/wysiwyg/28a.jpg)
 
-Độ tương phản là sự dị biệt giữa hai hay nhiều nhân tố. Với sự tương phản, một **[công ty thiết kế web chuyên nghiệp](http://thietkewebshop.vn/)** có thể tạo ra những điểm thích để thu hút sự để ý của người dùng. Hãy hình dong thảy các yếu tố trên một website đều giống nhau, chắc chắn sẽ không có bố cục rõ ràng, không có hệ thống phân cấp, nội dung trở thành khó hiểu. Cho nên, sự tương phản là một yếu tố tơ màng yếu giúp việc buồn **![thiết kế web doanh nghiệp](http://thietkewebshop.vn/thiet-ke-website-doanh-nghiep-gioi-thieu-cong-ty)** chuyên nghiệp và hiệu quả hơn.
+Độ tương phản là sự dị biệt giữa hai hay nhiều nhân tố. Với sự tương phản, một **[công ty thiết kế web chuyên nghiệp](http://thietkewebshop.vn/)** có thể tạo ra những điểm thích để thu hút sự để ý của người dùng. Hãy hình dong thảy các yếu tố trên một website đều giống nhau, chắc chắn sẽ không có bố cục rõ ràng, không có hệ thống phân cấp, nội dung trở thành khó hiểu. Cho nên, sự tương phản là một yếu tố tơ màng yếu giúp việc buồn **[thiết kế web doanh nghiệp](http://thietkewebshop.vn/thiet-ke-website-doanh-nghiep-gioi-thieu-cong-ty)** chuyên nghiệp và hiệu quả hơn.
 
 Trong bài viết này,chúng ta sẽ thấy sự tương phản có thể đạt được bằng cách tạo ra sự khác biệt trong 3 khía cạnh của bòn kế: màu sắc, kích thước và sự sắp xếp.
 
